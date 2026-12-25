@@ -1,0 +1,6 @@
+streamlit
+requests
+google-genai
+pydantic
+python-dotenv
+bandit
